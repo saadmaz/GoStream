@@ -1,0 +1,1 @@
+A lightning-fast, intelligent personal knowledge management system. Capture ideas, visualize a 2D force-directed knowledge graph, and chat with your notes using built-in OpenAI RAG. Built with React (Vite), Express, Tailwind CSS, and Drizzle ORM.
